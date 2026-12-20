@@ -34,6 +34,21 @@
             object-fit: cover;
             object-position: 100% center;
         }
+        #art-track {
+            display: flex;
+            gap: 4vmin;
+            position: relative;
+            left: 50%;
+            top: 50%;
+            transform: translate(0%, -50%);
+            user-select: none;
+        }
+        #art-track > .image {
+            width: 44vmin;
+            height: 64vmin;
+            object-fit: cover;
+            object-position: 100% center;
+        }
         .menu {
             height: 100%;
             width: 0;
