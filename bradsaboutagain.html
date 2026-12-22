@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Wamsicks · Brad's About Again">
+    <meta name="author" content="Samuel Wicks">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wamsicks · Brad's About Again</title>
+    <link rel="stylesheet" href="sitestyle.css">
+	 <span class="menu-icon" onclick="openNav()">&#9776;</span>
+</head>
+<body>
+    
+<div id="right_column"></div>
+<div id="container">
+        <h1>Brad's About Again</h1>
+    <hr style="width: 42vw;">	
+        <h3>Strolls in like a ninja</h3>
+        <h3>Spooks you like a stranger</h3>
+        <h3>Didn't hear the danger</h3>
+        <h3>Brad's about again</h3>
+        <h3> <br /> </h3>
+        <h3>Silly string he'll spurt</h3>
+        <h3>In a tartan shirt</h3>
+        <h3>Careful, you'll get hurt</h3>
+        <h3>Brad's about again</h3>
+        <h3> <br /> </h3>
+        <h3>He's certainly a prankster</h3>
+        <h3>What's he sent on Insta?</h3>
+        <h3>Is that a mime gangster?</h3>
+        <h3>Brad's about again</h3>
+        <h3> <br /> </h3>
+        <h3>He's got a nasty plan</h3>
+        <h3>Involving baking pans</h3>
+        <h3>BMI growths began</h3>
+        <h3>Brad's about again</h3>
+        <h3> <br /> </h3> 
+        <h3>He understands crime</h3>
+        <h3>Though not doing time</h3>
+        <h3>Criminologist in his prime</h3>
+        <h3>Brad's about again</h3>
+
+    <div id="myMenu" class="menu">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <div id="menu">
+            <ul id="menu-items">
+                <li class="menu-item"><a href="https://www.wamsicks.uk">Home</a></li>
+                <li class="menu-item"><a href="https://www.wamsicks.uk/about.html">About</a></li>
+                <li class="menu-item"><a href="https://www.wamsicks.uk/blog.html">Blog</a></li>
+                <li class="menu-item"><a href="https://www.wamsicks.uk/oldprojects.html">Portfolio</a></li>
+                <li class="menu-item"><a href="https://www.wamsicks.uk/contact.html">Contact Me</a></li>
+            </ul>
+            <div id="menu-background-pattern"></div>
+            <div id="menu-background-image"></div>
+        </div>
+    </div>
+
+    <script>
+        const menu = document.getElementById("menu");
+
+        Array.from(document.getElementsByClassName("menu-item")).forEach((item, index) => {
+            item.onmouseover = () => {
+                menu.dataset.activeIndex = index;
+            };
+        });
+
+        function openNav() {
+			document.getElementById("myMenu").style.width = "90%";
+            document.getElementById("myMenu").style.maxWidth = "968px";
+        }
+
+        function closeNav() {
+            document.getElementById("myMenu").style.width = "0";
+        }
+    </script>
+</body>
+</html>

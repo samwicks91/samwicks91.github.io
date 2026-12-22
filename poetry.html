@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Poetry">
+    <meta name="author" content="Samuel Wicks">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wamsicks · Poetry</title>
+    <link rel="stylesheet" href="sitestyle.css">
+        <div class="bar-container">
+            <span class="bar-icon" onclick="openNav()">&#9776;</span>
+                <a href="https://www.wamsicks.uk/index.xml" class="bar-link">RSS</a>
+        </div>
+</head>
+<body>
+
+<div id="container">
+    <hr style="width: 42vw;">	
+    <h1>Poetry</h1>
+    <h3>Sometimes I make the mistake of thinking my poetry is worth reading.</h3>
+	<h3>Maybe you'll find gold, maybe it was piss all along.</h3>
+<hr style="width: 42vw;">
+
+<div id="myPosts" class="post">
+    <ul id="post-items">
+        <li class="post-item"><a href="https://www.wamsicks.uk/parched.html">Parched</a></li>
+        <li class="post-item"><a href="https://www.wamsicks.uk/aleader.html">A Leader</a></li>
+	    <li class="post-item"><a href="https://www.wamsicks.uk/bradsaboutagain.html">Brad's About Again</a></li>
+	    <li class="post-item"><a href="https://www.wamsicks.uk/poetryisntcool.html">Poetry Isn't Cool</a></li>
+        <li class="post-item"><a href="https://www.wamsicks.uk/wayfielder.html">Wayfielder</a></li>
+    </ul>
+</div>
+<hr style="width: 42vw;">
+    <div id="myMenu" class="menu">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <div id="menu">
+            <ul id="menu-items">
+                <li class="menu-item"><a href="https://www.wamsicks.uk">Home</a></li>
+                <li class="menu-item"><a href="https://www.wamsicks.uk/about.html">About</a></li>
+                <li class="menu-item"><a href="https://www.wamsicks.uk/blog.html">Blog</a></li>
+                <li class="menu-item"><a href="https://www.wamsicks.uk/oldprojects.html">Portfolio</a></li>
+                <li class="menu-item"><a href="https://www.wamsicks.uk/contact.html">Contact Me</a></li>
+            </ul>
+            <div id="menu-background-pattern"></div>
+            <div id="menu-background-image"></div>
+        </div>
+    </div>
+
+    <script>
+        const menu = document.getElementById("menu");
+
+        Array.from(document.getElementsByClassName("menu-item")).forEach((item, index) => {
+            item.onmouseover = () => {
+                menu.dataset.activeIndex = index;
+            };
+        });
+
+        function openNav() {
+			document.getElementById("myMenu").style.width = "90%";
+            document.getElementById("myMenu").style.maxWidth = "968px";
+        }
+
+        function closeNav() {
+            document.getElementById("myMenu").style.width = "0";
+        }
+    </script>
+</body>
+</html>

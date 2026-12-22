@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Wamsicks · Poetry Isn't Cool">
+    <meta name="author" content="Samuel Wicks">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wamsicks · Poetry Isn't Cool</title>
+    <link rel="stylesheet" href="sitestyle.css">
+	 <span class="menu-icon" onclick="openNav()">&#9776;</span>
+</head>
+<body>
+    
+<div id="right_column"></div>
+<div id="container">
+        <h1>Poetry Isn't Cool</h1>
+    <hr style="width: 42vw;">	
+    <h3>I've heard poetry isn't cool </h3>
+    <h3>Anymore. Why use a tool </h3>
+    <h3>To write, talk, sing, rhyme </h3>
+    <h3>When that just wastes time? </h3>
+    <h3>Only 280 characters </h3>
+    <h3>Needed to send ambassadors, </h3>
+    <h3>Politicians, thespians and journalists </h3>
+    <h3>Congratulations or hitlists </h3>
+    <h3>With their name and address </h3>
+    <h3>On. So many media to express </h3>
+    <h3>Our thoughts, feelings, desires, </h3>
+    <h3>Opinions on police van pyres, </h3>
+    <h3>Love notes or threats of death. </h3>
+    <h3>So in this era of short breath </h3>
+    <h3>We are thankful for thumb </h3>
+    <h3>And fingers, devices to numb </h3>
+    <h3>That dull ache. A pleasure </h3>
+    <h3>With which brevity we measure. </h3>
+
+    <div id="myMenu" class="menu">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <div id="menu">
+            <ul id="menu-items">
+                <li class="menu-item"><a href="https://www.wamsicks.uk">Home</a></li>
+                <li class="menu-item"><a href="https://www.wamsicks.uk/about.html">About</a></li>
+                <li class="menu-item"><a href="https://www.wamsicks.uk/blog.html">Blog</a></li>
+                <li class="menu-item"><a href="https://www.wamsicks.uk/oldprojects.html">Portfolio</a></li>
+                <li class="menu-item"><a href="https://www.wamsicks.uk/contact.html">Contact Me</a></li>
+            </ul>
+            <div id="menu-background-pattern"></div>
+            <div id="menu-background-image"></div>
+        </div>
+    </div>
+
+    <script>
+        const menu = document.getElementById("menu");
+
+        Array.from(document.getElementsByClassName("menu-item")).forEach((item, index) => {
+            item.onmouseover = () => {
+                menu.dataset.activeIndex = index;
+            };
+        });
+
+        function openNav() {
+			document.getElementById("myMenu").style.width = "90%";
+            document.getElementById("myMenu").style.maxWidth = "968px";
+        }
+
+        function closeNav() {
+            document.getElementById("myMenu").style.width = "0";
+        }
+    </script>
+</body>
+</html>

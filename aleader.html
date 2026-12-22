@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Wamsicks · A Leader">
+    <meta name="author" content="Samuel Wicks">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wamsicks · A Leader</title>
+    <link rel="stylesheet" href="sitestyle.css">
+	 <span class="menu-icon" onclick="openNav()">&#9776;</span>
+</head>
+<body>
+    
+<div id="right_column"></div>
+<div id="container">
+         <h1>A Leader</h1>
+    <hr style="width: 42vw;">	
+        <h3>Dapper man about town</h3>
+        <h3>With a posh umbrella</h3>
+        <h3>Rarely seen with a frown</h3>
+        <h3>Likes a curry, but not with Stella.</h3>
+        <h3>When it's time for him to start</h3>
+        <h3>He arrives in a tasteful jacket</h3>
+        <h3>WikiHow's his favourite art</h3>
+        <h3>For when there is a racket.</h3>
+        <h3><br /></h3>
+        <h3>Nicer people, there may be some</h3>
+        <h3>But I don't think I've met one</h3>
+        <h3>Who makes people at ease when they come</h3>
+        <h3>To the office or fills it with fun</h3>
+        <h3>At least not with seniority</h3>
+        <h3>And in this world, that's what's at stake</h3>
+        <h3>When you make people your priority</h3>
+        <h3>Respect you earn and take.</h3>
+
+    <div id="myMenu" class="menu">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <div id="menu">
+            <ul id="menu-items">
+                <li class="menu-item"><a href="https://www.wamsicks.uk">Home</a></li>
+                <li class="menu-item"><a href="https://www.wamsicks.uk/about.html">About</a></li>
+                <li class="menu-item"><a href="https://www.wamsicks.uk/blog.html">Blog</a></li>
+                <li class="menu-item"><a href="https://www.wamsicks.uk/oldprojects.html">Portfolio</a></li>
+                <li class="menu-item"><a href="https://www.wamsicks.uk/contact.html">Contact Me</a></li>
+            </ul>
+            <div id="menu-background-pattern"></div>
+            <div id="menu-background-image"></div>
+        </div>
+    </div>
+
+    <script>
+        const menu = document.getElementById("menu");
+
+        Array.from(document.getElementsByClassName("menu-item")).forEach((item, index) => {
+            item.onmouseover = () => {
+                menu.dataset.activeIndex = index;
+            };
+        });
+
+        function openNav() {
+			document.getElementById("myMenu").style.width = "90%";
+            document.getElementById("myMenu").style.maxWidth = "968px";
+        }
+
+        function closeNav() {
+            document.getElementById("myMenu").style.width = "0";
+        }
+    </script>
+</body>
+</html>
